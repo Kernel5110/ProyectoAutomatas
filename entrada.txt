@@ -1,0 +1,10 @@
++ A B T1
+* T1 C X
+= A B
+IF== A B L1
++ C D X
+LABEL L1
+- X Y T2
+/ T2 Z T3
+% T3 2 T4
+= T4 RESULT
